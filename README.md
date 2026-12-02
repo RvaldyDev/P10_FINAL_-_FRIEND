@@ -1,7 +1,5 @@
 # Final Keyword dan Alternatif Friend di PHP (PBO Pertemuan 10)
 
-**Universitas Muhammadiyah Sukabumi**
-
 ## 🎯 Tujuan
 Memahami dan mengimplementasikan penggunaan `final class`, `final method`, kombinasi `final` dengan `polymorphism`, `private access` (*encapsulation*), serta alternatif konsep `friend` di PHP menggunakan *public getter* dan *helper class* tanpa database.
 
